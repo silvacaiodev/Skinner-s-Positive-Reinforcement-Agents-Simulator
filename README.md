@@ -2,8 +2,6 @@
 
 Um laboratório de psicologia em Python que simula os princípios de condicionamento operante de B.F. Skinner. Teste os efeitos de diferentes esquemas de reforço em agentes de IA ou sinta-os você mesmo no modo interativo.
 
-![](https://i.imgur.com/8QoO3uS.png) ---
-
 ## 🎯 Sobre o Projeto
 
 Este projeto é uma ferramenta pedagógica interativa, construída em Python com Tkinter, baseada na proposta de unir Psicologia (Behaviorismo) e Programação.
@@ -71,11 +69,11 @@ Este projeto foi escrito em Python 3 e usa apenas bibliotecas padrão.
     ```
 2.  Navegue até o diretório do projeto:
     ```bash
-    cd seu-repositorio
+    cd Skinner-s-Positive-Reinforcement-Agents-Simulator
     ```
 3.  Execute o script principal:
     ```bash
-    python simulador_skinner.py
+    python simulator.py
     ```
     *(Nota: O nome do arquivo .py pode variar)*
 
