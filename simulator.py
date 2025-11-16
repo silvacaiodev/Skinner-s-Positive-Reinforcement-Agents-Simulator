@@ -299,7 +299,7 @@ class JanelaDeSelecao:
 		self.agente_var = tk.StringVar(self.root)
 		self.agente_var.set(list(self.agentes_disponiveis.keys())[0])
 
-		self.tempos_niveis = {"Rápido (200ms)": 200, "Médio (500ms)": 500, "Lento (1000ms)": 1000}
+		self.tempos_niveis = {"Rápido (100ms)": 100, "Médio (500ms)": 500, "Lento (1500ms)": 1500}
 		self.tempo_var = tk.StringVar(self.root); self.tempo_var.set(list(self.tempos_niveis.keys())[0])
 		self.modos_reforco = ['imediato', 'atrasado', 'ausente']
 		self.reforco_var = tk.StringVar(self.root); self.reforco_var.set(self.modos_reforco[0])
